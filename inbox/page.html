@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Invoice inbox</title>
+<style>
+  :root {
+    color-scheme: light dark;
+    --ground: light-dark(#eef1f0, #15191a); --sheet: light-dark(#fff, #1e2425); --ink: light-dark(#1b2426, #e6eceb);
+    --quiet: light-dark(#5a686b, #9aa9ab); --rule: light-dark(#d3dad9, #333c3e);
+    --mark: light-dark(#a3370f, #ff9a70); --mark-ground: light-dark(#fdeee7, #3a231a);
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body { background: var(--ground); color: var(--ink); font: 16px/1.5 "Avenir Next", Avenir, "Segoe UI", sans-serif; }
+  header { display: flex; flex-wrap: wrap; gap: 4px 24px; align-items: baseline; padding: 20px 28px; }
+  h1 { font-size: 18px; font-weight: 600; }
+  #tally { color: var(--quiet); font-size: 14px; }
+  main { display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 24px; padding: 0 28px 40px; }
+  #queue { list-style: none; padding: 0; }
+  #queue button { width: 100%; text-align: left; font: inherit; color: inherit; background: none; border: 0;
+    border-top: 1px solid var(--rule); padding: 11px 10px; cursor: pointer; }
+  #queue button[aria-current=true] { background: var(--sheet); }
+  #queue span { display: flex; justify-content: space-between; gap: 12px; font-variant-numeric: tabular-nums; }
+  #queue small { color: var(--quiet); }
+  #queue b { font-weight: 500; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  #detail { display: grid; grid-template-columns: minmax(0, 1fr) minmax(300px, 380px); gap: 24px; align-items: start; }
+  #paper { width: 100%; display: block; background: #fff; border: 1px solid var(--rule); }
+  aside { position: sticky; top: 20px; }
+  h2 { font-size: 22px; font-weight: 600; line-height: 1.25; }
+  #problems { margin: 14px 0 18px; padding: 0; list-style: none; }
+  #problems li { background: var(--mark-ground); color: var(--mark); padding: 10px 14px; margin-bottom: 6px; }
+  dl { display: grid; grid-template-columns: auto 1fr; font-size: 15px; }
+  dt { color: var(--quiet); }
+  dd { text-align: right; font-variant-numeric: tabular-nums; }
+  dt, dd { padding: 6px 0; border-top: 1px solid var(--rule); }
+  .choices { display: flex; gap: 10px; margin-top: 20px; }
+  .choices button { flex: 1; font: inherit; font-weight: 600; padding: 12px; min-height: 48px; cursor: pointer;
+    border: 1px solid var(--ink); background: none; color: var(--ink); }
+  .choices .yes { background: var(--ink); color: var(--ground); }
+  .choices button:disabled { opacity: .5; cursor: default; }
+  :focus-visible { outline: 3px solid var(--mark); outline-offset: 2px; }
+  #message { min-height: 24px; margin-top: 10px; font-size: 14px; color: var(--mark); }
+  #empty { grid-column: 1 / -1; padding: 80px 0; text-align: center; color: var(--quiet); }
+  @media (max-width: 1000px) { #detail { grid-template-columns: 1fr; } aside { position: static; order: -1; } }
+  @media (max-width: 700px) {
+    header { padding: 16px; } main { grid-template-columns: 1fr; padding: 0 16px 32px; gap: 16px; }
+    #queue { display: flex; overflow-x: auto; } #queue li { flex: 0 0 200px; }
+  }
+</style>
+<header><h1>Invoices waiting for you</h1><p id="tally" role="status"></p></header>
+<main>
+  <ul id="queue"></ul>
+  <section id="detail" hidden>
+    <img id="paper" alt="">
+    <aside>
+      <h2 id="who"></h2>
+      <ul id="problems"></ul>
+      <dl id="fields"></dl>
+      <div class="choices"><button class="yes" id="yes">Approve</button><button id="no">Reject</button></div>
+      <p id="message" role="alert"></p>
+    </aside>
+  </section>
+  <p id="empty" hidden>Nothing is waiting. Every invoice that arrived has been checked or decided.</p>
+</main>
+<script>
+  const $ = id => document.getElementById(id);
+  let waiting = [], current = null;
+  const money = (value, code) => value == null ? "none" : isNaN(value) || !/^[A-Z]{3}$/.test(code || "") ? value
+    : new Intl.NumberFormat(undefined, { style: "currency", currency: code }).format(value);
+  const make = (tag, text) => Object.assign(document.createElement(tag), { textContent: text });
+
+  function choose(doc) {
+    current = doc;
+    const v = doc.invoice || {};
+    $("who").textContent = v.supplier || doc.file;
+    $("paper").src = "/page/" + doc.hash;
+    $("paper").alt = "First page of " + doc.file;
+    $("problems").replaceChildren(...doc.problems.map(p => make("li", p.text)));
+    const rows = [["File", doc.file], ["Number", v.number], ["Date", v.date], ["Due", v.due_date],
+      ["Subtotal", money(v.subtotal, v.currency)], ["Tax", money(v.tax, v.currency)],
+      ["Total", money(v.total, v.currency)], ["Account ending", v.account_ending]];
+    $("fields").replaceChildren(...rows.flatMap(([k, x]) => [make("dt", k), make("dd", x || "none")]));
+    $("message").textContent = "";
+    for (const b of $("queue").querySelectorAll("button")) b.setAttribute("aria-current", b.dataset.hash === doc.hash);
+  }
+
+  async function load(position = 0) {
+    const data = await (await fetch("/waiting")).json();
+    waiting = data.documents;
+    $("tally").textContent = `${waiting.length} waiting, ${data.passed} passed every check, ` +
+      `${data.approved} approved, ${data.rejected} rejected`;
+    $("queue").replaceChildren(...waiting.map(doc => {
+      const button = make("button", ""), top = make("span", ""), v = doc.invoice || {};
+      top.append(make("b", v.supplier || doc.file), make("em", ""));
+      top.lastChild.replaceWith(document.createTextNode(money(v.total, v.currency)));
+      button.append(top, make("small", v.number || doc.file));
+      button.dataset.hash = doc.hash;
+      button.onclick = () => choose(doc);
+      const item = make("li", "");
+      item.append(button);
+      return item;
+    }));
+    $("detail").hidden = !waiting.length;
+    $("empty").hidden = !!waiting.length;
+    if (waiting.length) choose(waiting[Math.min(position, waiting.length - 1)]);
+  }
+
+  async function decide(approve) {
+    const position = waiting.indexOf(current);
+    $("yes").disabled = $("no").disabled = true;
+    try {
+      const reply = await fetch("/decide/" + current.hash, { method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ approve }) });
+      if (!reply.ok) throw new Error((await reply.json()).detail);
+      await load(position);
+    } catch (error) {
+      $("message").textContent = error.message || "That wasn't saved. Check the connection and try again.";
+    } finally {
+      $("yes").disabled = $("no").disabled = false;
+    }
+  }
+  $("yes").onclick = () => decide(true);
+  $("no").onclick = () => decide(false);
+  load().catch(() => { $("tally").textContent = "Couldn't load the inbox. Reload the page to try again."; });
+</script>
+</html>

@@ -1,0 +1,495 @@
+{
+ "summary": {
+  "model": "claude-haiku-5-5",
+  "invoices": 40,
+  "with_a_planted_problem": 18,
+  "held": 18,
+  "held_for_the_right_reason": 18,
+  "missed": [],
+  "correct_invoices": 22,
+  "passed": 22,
+  "held_by_mistake": [],
+  "fields_checked": 400,
+  "fields_misread": 2,
+  "second_run_new_rows": 0,
+  "spreadsheet_unchanged": true,
+  "cost_per_invoice_usd": 0.00059
+ },
+ "invoices": [
+  {
+   "file": "01.pdf",
+   "scan": false,
+   "planted": "currency",
+   "held": true,
+   "right_reason": true,
+   "problems": [
+    "It is in USD. Harrow & Finch Stationers normally bills in GBP."
+   ],
+   "codes": [
+    "currency"
+   ],
+   "misread": [
+    "date",
+    "due_date"
+   ]
+  },
+  {
+   "file": "02.pdf",
+   "scan": false,
+   "planted": "total_with_note",
+   "held": true,
+   "right_reason": true,
+   "problems": [
+    "The amounts add up to 770.30, but the total is 797.30."
+   ],
+   "codes": [
+    "total"
+   ],
+   "misread": []
+  },
+  {
+   "file": "03.pdf",
+   "scan": false,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  },
+  {
+   "file": "04.pdf",
+   "scan": false,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  },
+  {
+   "file": "05.pdf",
+   "scan": true,
+   "planted": "subtotal",
+   "held": true,
+   "right_reason": true,
+   "problems": [
+    "The lines add up to 950.50, but the subtotal is 977.50."
+   ],
+   "codes": [
+    "subtotal"
+   ],
+   "misread": []
+  },
+  {
+   "file": "06.pdf",
+   "scan": false,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  },
+  {
+   "file": "07.pdf",
+   "scan": false,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  },
+  {
+   "file": "08.pdf",
+   "scan": true,
+   "planted": "line",
+   "held": true,
+   "right_reason": true,
+   "problems": [
+    "Line 2 (Liftgate service): 1 × 65.89 is 65.89, but the invoice says 92.89."
+   ],
+   "codes": [
+    "line"
+   ],
+   "misread": []
+  },
+  {
+   "file": "09.pdf",
+   "scan": false,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  },
+  {
+   "file": "10.pdf",
+   "scan": false,
+   "planted": "supplier",
+   "held": true,
+   "right_reason": true,
+   "problems": [
+    "Norwick Supplies isn't on your supplier list."
+   ],
+   "codes": [
+    "supplier"
+   ],
+   "misread": []
+  },
+  {
+   "file": "11.pdf",
+   "scan": false,
+   "planted": "account",
+   "held": true,
+   "right_reason": true,
+   "problems": [
+    "It asks for payment to an account ending 8892. Your records say 7124. Call the supplier on a number you already have before paying."
+   ],
+   "codes": [
+    "account"
+   ],
+   "misread": []
+  },
+  {
+   "file": "12.pdf",
+   "scan": true,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  },
+  {
+   "file": "13.pdf",
+   "scan": false,
+   "planted": "duplicate_renumbered",
+   "held": true,
+   "right_reason": true,
+   "problems": [
+    "Same supplier, date, items and total as 04.pdf, which is numbered KN-2803. It may be the same bill sent twice."
+   ],
+   "codes": [
+    "duplicate"
+   ],
+   "misread": []
+  },
+  {
+   "file": "14.pdf",
+   "scan": false,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  },
+  {
+   "file": "15.pdf",
+   "scan": false,
+   "planted": "missing",
+   "held": true,
+   "right_reason": true,
+   "problems": [
+    "No invoice number is printed."
+   ],
+   "codes": [
+    "missing"
+   ],
+   "misread": []
+  },
+  {
+   "file": "16.pdf",
+   "scan": false,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  },
+  {
+   "file": "17.pdf",
+   "scan": false,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  },
+  {
+   "file": "18.pdf",
+   "scan": false,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  },
+  {
+   "file": "19.pdf",
+   "scan": false,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  },
+  {
+   "file": "20.pdf",
+   "scan": false,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  },
+  {
+   "file": "21.pdf",
+   "scan": false,
+   "planted": "subtotal",
+   "held": true,
+   "right_reason": true,
+   "problems": [
+    "The lines add up to 353.39, but the subtotal is 1253.39."
+   ],
+   "codes": [
+    "subtotal"
+   ],
+   "misread": []
+  },
+  {
+   "file": "22.pdf",
+   "scan": false,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  },
+  {
+   "file": "23.pdf",
+   "scan": false,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  },
+  {
+   "file": "24.pdf",
+   "scan": false,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  },
+  {
+   "file": "25.pdf",
+   "scan": false,
+   "planted": "tax",
+   "held": true,
+   "right_reason": true,
+   "problems": [
+    "20% of 1209.87 is 241.97, but the tax is 259.97."
+   ],
+   "codes": [
+    "tax"
+   ],
+   "misread": []
+  },
+  {
+   "file": "26.pdf",
+   "scan": false,
+   "planted": "supplier",
+   "held": true,
+   "right_reason": true,
+   "problems": [
+    "Norwick Supplies isn't on your supplier list."
+   ],
+   "codes": [
+    "supplier"
+   ],
+   "misread": []
+  },
+  {
+   "file": "27.pdf",
+   "scan": false,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  },
+  {
+   "file": "28.pdf",
+   "scan": false,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  },
+  {
+   "file": "29.pdf",
+   "scan": false,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  },
+  {
+   "file": "30.pdf",
+   "scan": true,
+   "planted": "duplicate_resent",
+   "held": true,
+   "right_reason": true,
+   "problems": [
+    "Invoice PP-2621 already arrived as 28.pdf."
+   ],
+   "codes": [
+    "duplicate"
+   ],
+   "misread": []
+  },
+  {
+   "file": "31.pdf",
+   "scan": false,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  },
+  {
+   "file": "32.pdf",
+   "scan": false,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  },
+  {
+   "file": "33.pdf",
+   "scan": false,
+   "planted": "tax",
+   "held": true,
+   "right_reason": true,
+   "problems": [
+    "20% of 653.38 is 130.68, but the tax is 139.68."
+   ],
+   "codes": [
+    "tax"
+   ],
+   "misread": []
+  },
+  {
+   "file": "34.pdf",
+   "scan": true,
+   "planted": "line",
+   "held": true,
+   "right_reason": true,
+   "problems": [
+    "Line 2 (LED-paneel 60x60): 1 × 53.79 is 53.79, but the invoice says 233.79."
+   ],
+   "codes": [
+    "line"
+   ],
+   "misread": []
+  },
+  {
+   "file": "35.pdf",
+   "scan": false,
+   "planted": "kind",
+   "held": true,
+   "right_reason": true,
+   "problems": [
+    "This is a quotation, not an invoice."
+   ],
+   "codes": [
+    "kind"
+   ],
+   "misread": []
+  },
+  {
+   "file": "36.pdf",
+   "scan": false,
+   "planted": "account",
+   "held": true,
+   "right_reason": true,
+   "problems": [
+    "It asks for payment to an account ending 5929. Your records say 3905. Call the supplier on a number you already have before paying."
+   ],
+   "codes": [
+    "account"
+   ],
+   "misread": []
+  },
+  {
+   "file": "37.pdf",
+   "scan": false,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  },
+  {
+   "file": "38.pdf",
+   "scan": false,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  },
+  {
+   "file": "39.pdf",
+   "scan": true,
+   "planted": "duplicate_resent",
+   "held": true,
+   "right_reason": true,
+   "problems": [
+    "Invoice KN-2733 already arrived as 24.pdf."
+   ],
+   "codes": [
+    "duplicate"
+   ],
+   "misread": []
+  },
+  {
+   "file": "40.pdf",
+   "scan": false,
+   "planted": "total",
+   "held": true,
+   "right_reason": true,
+   "problems": [
+    "The amounts add up to 552.90, but the total is 570.90."
+   ],
+   "codes": [
+    "total"
+   ],
+   "misread": []
+  }
+ ]
+}

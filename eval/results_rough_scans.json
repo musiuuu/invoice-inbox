@@ -1,0 +1,563 @@
+{
+ "summary": {
+  "model": "claude-haiku-5-5",
+  "invoices": 40,
+  "with_a_planted_problem": 18,
+  "held": 18,
+  "held_for_the_right_reason": 17,
+  "missed": [],
+  "correct_invoices": 22,
+  "passed": 16,
+  "held_by_mistake": [
+   "06.pdf",
+   "07.pdf",
+   "09.pdf",
+   "10.pdf",
+   "27.pdf",
+   "28.pdf"
+  ],
+  "fields_checked": 400,
+  "fields_misread": 13,
+  "second_run_new_rows": 0,
+  "spreadsheet_unchanged": true,
+  "cost_per_invoice_usd": 0.0013
+ },
+ "invoices": [
+  {
+   "file": "01.pdf",
+   "scan": true,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  },
+  {
+   "file": "02.pdf",
+   "scan": true,
+   "planted": "missing",
+   "held": true,
+   "right_reason": true,
+   "problems": [
+    "No invoice number is printed."
+   ],
+   "codes": [
+    "missing"
+   ],
+   "misread": []
+  },
+  {
+   "file": "03.pdf",
+   "scan": true,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  },
+  {
+   "file": "04.pdf",
+   "scan": true,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": [
+    "number"
+   ]
+  },
+  {
+   "file": "05.pdf",
+   "scan": true,
+   "planted": "supplier",
+   "held": true,
+   "right_reason": true,
+   "problems": [
+    "Two readings of this scan gave a different date: 2026-10-30 and 2025-10-30.",
+    "Norwick Supplies isn't on your supplier list."
+   ],
+   "codes": [
+    "reading",
+    "supplier"
+   ],
+   "misread": [
+    "account_ending"
+   ]
+  },
+  {
+   "file": "06.pdf",
+   "scan": true,
+   "planted": null,
+   "held": true,
+   "right_reason": false,
+   "problems": [
+    "Line 1 (Creation de catalogue): 6 × 356.33 is 2137.98, but the invoice says 2137.86.",
+    "It asks for payment to an account ending 1846. Your records say 1848. Call the supplier on a number you already have before paying."
+   ],
+   "codes": [
+    "account",
+    "line"
+   ],
+   "misread": [
+    "account_ending"
+   ]
+  },
+  {
+   "file": "07.pdf",
+   "scan": true,
+   "planted": null,
+   "held": true,
+   "right_reason": false,
+   "problems": [
+    "Two readings of this scan gave a different subtotal: 145.06 and 145.00.",
+    "The lines add up to 145.00, but the subtotal is 145.06.",
+    "The amounts add up to 157.02, but the total is 156.96."
+   ],
+   "codes": [
+    "reading",
+    "subtotal",
+    "total"
+   ],
+   "misread": [
+    "subtotal"
+   ]
+  },
+  {
+   "file": "08.pdf",
+   "scan": true,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  },
+  {
+   "file": "09.pdf",
+   "scan": true,
+   "planted": null,
+   "held": true,
+   "right_reason": false,
+   "problems": [
+    "Two readings of this scan gave a different line 1: 93.58 and 89.58.",
+    "The lines add up to 155.49, but the subtotal is 151.49."
+   ],
+   "codes": [
+    "reading",
+    "subtotal"
+   ],
+   "misread": [
+    "number",
+    "line_amounts"
+   ]
+  },
+  {
+   "file": "10.pdf",
+   "scan": true,
+   "planted": null,
+   "held": true,
+   "right_reason": false,
+   "problems": [
+    "Line 1 (Managed switch, 24 port): 4 × 195.63 is 782.52, but the invoice says 782.12.",
+    "Line 2 (Cat6 cable run, installed): 25 × 109.86 is 2746.50, but the invoice says 2741.50.",
+    "It asks for payment to an account ending 4237. Your records say 8237. Call the supplier on a number you already have before paying."
+   ],
+   "codes": [
+    "account",
+    "line"
+   ],
+   "misread": [
+    "account_ending"
+   ]
+  },
+  {
+   "file": "11.pdf",
+   "scan": true,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  },
+  {
+   "file": "12.pdf",
+   "scan": true,
+   "planted": "line",
+   "held": true,
+   "right_reason": true,
+   "problems": [
+    "Line 3 (Business cards, box of 250): 1 × 24.74 is 24.74, but the invoice says 114.74."
+   ],
+   "codes": [
+    "line"
+   ],
+   "misread": []
+  },
+  {
+   "file": "13.pdf",
+   "scan": true,
+   "planted": "line",
+   "held": true,
+   "right_reason": true,
+   "problems": [
+    "Line 2 (Fuel surcharge): 2 × 30.93 is 61.86, but the invoice says 241.86."
+   ],
+   "codes": [
+    "line"
+   ],
+   "misread": []
+  },
+  {
+   "file": "14.pdf",
+   "scan": true,
+   "planted": "account",
+   "held": true,
+   "right_reason": true,
+   "problems": [
+    "It asks for payment to an account ending 6334. Your records say 2261. Call the supplier on a number you already have before paying."
+   ],
+   "codes": [
+    "account"
+   ],
+   "misread": []
+  },
+  {
+   "file": "15.pdf",
+   "scan": true,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  },
+  {
+   "file": "16.pdf",
+   "scan": true,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  },
+  {
+   "file": "17.pdf",
+   "scan": true,
+   "planted": "total",
+   "held": true,
+   "right_reason": true,
+   "problems": [
+    "The amounts add up to 786.62, but the total is 813.62."
+   ],
+   "codes": [
+    "total"
+   ],
+   "misread": []
+  },
+  {
+   "file": "18.pdf",
+   "scan": true,
+   "planted": "tax",
+   "held": true,
+   "right_reason": true,
+   "problems": [
+    "Two readings of this scan gave a different line 4: -89.98 and -39.98.",
+    "0% of 1709.62 is 0.00, but the tax is 18.00."
+   ],
+   "codes": [
+    "reading",
+    "tax"
+   ],
+   "misread": []
+  },
+  {
+   "file": "19.pdf",
+   "scan": true,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  },
+  {
+   "file": "20.pdf",
+   "scan": true,
+   "planted": "subtotal",
+   "held": true,
+   "right_reason": true,
+   "problems": [
+    "The lines add up to 626.59, but the subtotal is 635.59."
+   ],
+   "codes": [
+    "subtotal"
+   ],
+   "misread": []
+  },
+  {
+   "file": "21.pdf",
+   "scan": true,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  },
+  {
+   "file": "22.pdf",
+   "scan": true,
+   "planted": "currency",
+   "held": true,
+   "right_reason": true,
+   "problems": [
+    "It is in USD. Calder Valley Coffee Roasters normally bills in GBP."
+   ],
+   "codes": [
+    "currency"
+   ],
+   "misread": []
+  },
+  {
+   "file": "23.pdf",
+   "scan": true,
+   "planted": "kind",
+   "held": true,
+   "right_reason": true,
+   "problems": [
+    "This is a quotation, not an invoice."
+   ],
+   "codes": [
+    "kind"
+   ],
+   "misread": []
+  },
+  {
+   "file": "24.pdf",
+   "scan": true,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  },
+  {
+   "file": "25.pdf",
+   "scan": true,
+   "planted": "subtotal",
+   "held": true,
+   "right_reason": true,
+   "problems": [
+    "The lines add up to 2200.55, but the subtotal is 2290.35."
+   ],
+   "codes": [
+    "subtotal"
+   ],
+   "misread": [
+    "line_amounts"
+   ]
+  },
+  {
+   "file": "26.pdf",
+   "scan": true,
+   "planted": "account",
+   "held": true,
+   "right_reason": true,
+   "problems": [
+    "It asks for payment to an account ending 0533. Your records say 9082. Call the supplier on a number you already have before paying."
+   ],
+   "codes": [
+    "account"
+   ],
+   "misread": []
+  },
+  {
+   "file": "27.pdf",
+   "scan": true,
+   "planted": null,
+   "held": true,
+   "right_reason": false,
+   "problems": [
+    "Two readings of this scan gave a different account ending: 2261 and 2361."
+   ],
+   "codes": [
+    "reading"
+   ],
+   "misread": []
+  },
+  {
+   "file": "28.pdf",
+   "scan": true,
+   "planted": null,
+   "held": true,
+   "right_reason": false,
+   "problems": [
+    "Line 1 (Tissue paper, 480 sheets): 25 × 19.91 is 497.75, but the invoice says 472.75."
+   ],
+   "codes": [
+    "line"
+   ],
+   "misread": [
+    "number"
+   ]
+  },
+  {
+   "file": "29.pdf",
+   "scan": true,
+   "planted": "tax",
+   "held": true,
+   "right_reason": false,
+   "problems": [
+    "Two readings of this scan gave a different tax: 5.40 and 23.85.",
+    "The amounts add up to 70.81, but the total is 89.26."
+   ],
+   "codes": [
+    "reading",
+    "total"
+   ],
+   "misread": [
+    "tax",
+    "number",
+    "date"
+   ]
+  },
+  {
+   "file": "30.pdf",
+   "scan": true,
+   "planted": "duplicate_renumbered",
+   "held": true,
+   "right_reason": true,
+   "problems": [
+    "Same supplier, date, items and total as 03.pdf, which is numbered H-2670. It may be the same bill sent twice."
+   ],
+   "codes": [
+    "duplicate"
+   ],
+   "misread": []
+  },
+  {
+   "file": "31.pdf",
+   "scan": true,
+   "planted": "duplicate_resent",
+   "held": true,
+   "right_reason": true,
+   "problems": [
+    "Invoice HW-2852 already arrived as 01.pdf."
+   ],
+   "codes": [
+    "duplicate"
+   ],
+   "misread": []
+  },
+  {
+   "file": "32.pdf",
+   "scan": true,
+   "planted": "supplier",
+   "held": true,
+   "right_reason": true,
+   "problems": [
+    "Norwick Supplies isn't on your supplier list."
+   ],
+   "codes": [
+    "supplier"
+   ],
+   "misread": []
+  },
+  {
+   "file": "33.pdf",
+   "scan": true,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  },
+  {
+   "file": "34.pdf",
+   "scan": true,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  },
+  {
+   "file": "35.pdf",
+   "scan": true,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  },
+  {
+   "file": "36.pdf",
+   "scan": true,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": [
+    "number"
+   ]
+  },
+  {
+   "file": "37.pdf",
+   "scan": true,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  },
+  {
+   "file": "38.pdf",
+   "scan": true,
+   "planted": "total_with_note",
+   "held": true,
+   "right_reason": true,
+   "problems": [
+    "The amounts add up to 247.20, but the total is 337.20."
+   ],
+   "codes": [
+    "total"
+   ],
+   "misread": []
+  },
+  {
+   "file": "39.pdf",
+   "scan": true,
+   "planted": "duplicate_resent",
+   "held": true,
+   "right_reason": true,
+   "problems": [
+    "Invoice BP-2635 already arrived as 27.pdf."
+   ],
+   "codes": [
+    "duplicate"
+   ],
+   "misread": []
+  },
+  {
+   "file": "40.pdf",
+   "scan": true,
+   "planted": null,
+   "held": false,
+   "right_reason": false,
+   "problems": [],
+   "codes": [],
+   "misread": []
+  }
+ ]
+}

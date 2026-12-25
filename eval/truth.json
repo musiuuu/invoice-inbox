@@ -1,0 +1,896 @@
+[
+ {
+  "file": "01.pdf",
+  "planted": "currency",
+  "expected": "currency",
+  "scan": false,
+  "fields": {
+   "supplier": "Harrow & Finch Stationers",
+   "number": "H-2600",
+   "date": "2026-09-08",
+   "due_date": "2026-10-08",
+   "currency": "USD",
+   "subtotal": "128.63",
+   "tax": "25.73",
+   "total": "154.36",
+   "account_ending": "4417",
+   "line_amounts": [
+    "78.92",
+    "49.71"
+   ]
+  }
+ },
+ {
+  "file": "02.pdf",
+  "planted": "total_with_note",
+  "expected": "total",
+  "scan": false,
+  "fields": {
+   "supplier": "Brightwater Office Cleaning Ltd",
+   "number": "BO-2614",
+   "date": "2026-11-07",
+   "due_date": "2026-12-07",
+   "currency": "GBP",
+   "subtotal": "641.92",
+   "tax": "128.38",
+   "total": "797.30",
+   "account_ending": "3356",
+   "line_amounts": [
+    "78.89",
+    "596.82",
+    "-33.79"
+   ]
+  }
+ },
+ {
+  "file": "03.pdf",
+  "planted": null,
+  "expected": null,
+  "scan": false,
+  "fields": {
+   "supplier": "Bluestem Print Works",
+   "number": "BP-2845",
+   "date": "2026-09-18",
+   "due_date": "2026-10-18",
+   "currency": "USD",
+   "subtotal": "908.48",
+   "tax": "59.05",
+   "total": "967.53",
+   "account_ending": "2261",
+   "line_amounts": [
+    "809.20",
+    "78.54",
+    "20.74"
+   ]
+  }
+ },
+ {
+  "file": "04.pdf",
+  "planted": null,
+  "expected": null,
+  "scan": false,
+  "fields": {
+   "supplier": "Kestrel Network Services",
+   "number": "KN-2803",
+   "date": "2026-11-04",
+   "due_date": "2026-12-19",
+   "currency": "GBP",
+   "subtotal": "2634.04",
+   "tax": "526.81",
+   "total": "3160.85",
+   "account_ending": "8237",
+   "line_amounts": [
+    "2084.50",
+    "231.82",
+    "317.72"
+   ]
+  }
+ },
+ {
+  "file": "05.pdf",
+  "planted": "subtotal",
+  "expected": "subtotal",
+  "scan": true,
+  "fields": {
+   "supplier": "Holzmann Werkzeuge GmbH",
+   "number": "HW-2642",
+   "date": "2026-09-25",
+   "due_date": "2026-10-09",
+   "currency": "EUR",
+   "subtotal": "977.50",
+   "tax": "185.73",
+   "total": "1163.23",
+   "account_ending": "6673",
+   "line_amounts": [
+    "43.28",
+    "343.00",
+    "520.72",
+    "43.50"
+   ]
+  }
+ },
+ {
+  "file": "06.pdf",
+  "planted": null,
+  "expected": null,
+  "scan": false,
+  "fields": {
+   "supplier": "Bluestem Print Works",
+   "number": "BP-2635",
+   "date": "2026-11-01",
+   "due_date": "2026-12-01",
+   "currency": "USD",
+   "subtotal": "584.81",
+   "tax": "38.01",
+   "total": "622.82",
+   "account_ending": "2261",
+   "line_amounts": [
+    "203.31",
+    "350.00",
+    "31.50"
+   ]
+  }
+ },
+ {
+  "file": "07.pdf",
+  "planted": null,
+  "expected": null,
+  "scan": false,
+  "fields": {
+   "supplier": "Holzmann Werkzeuge GmbH",
+   "number": "HW-2782",
+   "date": "2026-11-21",
+   "due_date": "2026-12-05",
+   "currency": "EUR",
+   "subtotal": "1979.98",
+   "tax": "376.20",
+   "total": "2356.18",
+   "account_ending": "6673",
+   "line_amounts": [
+    "1942.68",
+    "37.30"
+   ]
+  }
+ },
+ {
+  "file": "08.pdf",
+  "planted": "line",
+  "expected": "line",
+  "scan": true,
+  "fields": {
+   "supplier": "Tallgrass Freight LLC",
+   "number": "TF-2768",
+   "date": "2026-12-02",
+   "due_date": "2027-01-16",
+   "currency": "USD",
+   "subtotal": "416.79",
+   "tax": "0.00",
+   "total": "416.79",
+   "account_ending": "5590",
+   "line_amounts": [
+    "323.90",
+    "92.89"
+   ]
+  }
+ },
+ {
+  "file": "09.pdf",
+  "planted": null,
+  "expected": null,
+  "scan": false,
+  "fields": {
+   "supplier": "Tallgrass Freight LLC",
+   "number": "TF-2698",
+   "date": "2026-09-21",
+   "due_date": "2026-10-05",
+   "currency": "USD",
+   "subtotal": "278.31",
+   "tax": "0.00",
+   "total": "278.31",
+   "account_ending": "5590",
+   "line_amounts": [
+    "226.69",
+    "51.62"
+   ]
+  }
+ },
+ {
+  "file": "10.pdf",
+  "planted": "supplier",
+  "expected": "supplier",
+  "scan": false,
+  "fields": {
+   "supplier": "Norwick Supplies",
+   "number": "HW-2852",
+   "date": "2026-12-06",
+   "due_date": "2027-01-05",
+   "currency": "EUR",
+   "subtotal": "1833.58",
+   "tax": "348.38",
+   "total": "2181.96",
+   "account_ending": "6673",
+   "line_amounts": [
+    "1442.70",
+    "21.90",
+    "267.36",
+    "198.12",
+    "-96.50"
+   ]
+  }
+ },
+ {
+  "file": "11.pdf",
+  "planted": "account",
+  "expected": "account",
+  "scan": false,
+  "fields": {
+   "supplier": "Pinecrest Packaging Inc.",
+   "number": "PP-2761",
+   "date": "2026-12-06",
+   "due_date": "2027-01-05",
+   "currency": "USD",
+   "subtotal": "313.46",
+   "tax": "25.86",
+   "total": "339.32",
+   "account_ending": "8892",
+   "line_amounts": [
+    "236.24",
+    "7.72",
+    "56.16",
+    "13.34"
+   ]
+  }
+ },
+ {
+  "file": "12.pdf",
+  "planted": null,
+  "expected": null,
+  "scan": true,
+  "fields": {
+   "supplier": "Pinecrest Packaging Inc.",
+   "number": "PP-2831",
+   "date": "2026-11-06",
+   "due_date": "2026-12-06",
+   "currency": "USD",
+   "subtotal": "446.32",
+   "tax": "36.82",
+   "total": "483.14",
+   "account_ending": "7124",
+   "line_amounts": [
+    "321.18",
+    "97.08",
+    "14.64",
+    "13.42"
+   ]
+  }
+ },
+ {
+  "file": "13.pdf",
+  "planted": "duplicate_renumbered",
+  "expected": "duplicate",
+  "scan": false,
+  "fields": {
+   "supplier": "Kestrel Network Services",
+   "number": "KN-2803A",
+   "date": "2026-11-04",
+   "due_date": "2026-12-19",
+   "currency": "GBP",
+   "subtotal": "2634.04",
+   "tax": "526.81",
+   "total": "3160.85",
+   "account_ending": "8237",
+   "line_amounts": [
+    "2084.50",
+    "231.82",
+    "317.72"
+   ]
+  }
+ },
+ {
+  "file": "14.pdf",
+  "planted": null,
+  "expected": null,
+  "scan": false,
+  "fields": {
+   "supplier": "Kestrel Network Services",
+   "number": "KN-2663",
+   "date": "2026-11-20",
+   "due_date": "2026-12-20",
+   "currency": "GBP",
+   "subtotal": "8171.62",
+   "tax": "1634.32",
+   "total": "9805.94",
+   "account_ending": "8237",
+   "line_amounts": [
+    "740.16",
+    "5587.50",
+    "274.96",
+    "1569.00"
+   ]
+  }
+ },
+ {
+  "file": "15.pdf",
+  "planted": "missing",
+  "expected": "missing",
+  "scan": false,
+  "fields": {
+   "supplier": "Pinecrest Packaging Inc.",
+   "number": null,
+   "date": "2026-09-10",
+   "due_date": "2026-10-10",
+   "currency": "USD",
+   "subtotal": "812.17",
+   "tax": "67.00",
+   "total": "879.17",
+   "account_ending": "7124",
+   "line_amounts": [
+    "210.92",
+    "180.00",
+    "421.25"
+   ]
+  }
+ },
+ {
+  "file": "16.pdf",
+  "planted": null,
+  "expected": null,
+  "scan": false,
+  "fields": {
+   "supplier": "Calder Valley Coffee Roasters",
+   "number": "CV-2817",
+   "date": "2026-11-26",
+   "due_date": "2026-12-26",
+   "currency": "GBP",
+   "subtotal": "1729.93",
+   "tax": "0.00",
+   "total": "1729.93",
+   "account_ending": "9082",
+   "line_amounts": [
+    "1620.25",
+    "38.56",
+    "71.12"
+   ]
+  }
+ },
+ {
+  "file": "17.pdf",
+  "planted": null,
+  "expected": null,
+  "scan": false,
+  "fields": {
+   "supplier": "Bluestem Print Works",
+   "number": "BP-2775",
+   "date": "2026-12-03",
+   "due_date": "2027-01-17",
+   "currency": "USD",
+   "subtotal": "382.43",
+   "tax": "24.86",
+   "total": "407.29",
+   "account_ending": "2261",
+   "line_amounts": [
+    "15.74",
+    "116.58",
+    "230.46",
+    "19.65"
+   ]
+  }
+ },
+ {
+  "file": "18.pdf",
+  "planted": null,
+  "expected": null,
+  "scan": false,
+  "fields": {
+   "supplier": "Brightwater Office Cleaning Ltd",
+   "number": "BO-2824",
+   "date": "2026-10-10",
+   "due_date": "2026-11-24",
+   "currency": "GBP",
+   "subtotal": "818.23",
+   "tax": "163.65",
+   "total": "981.88",
+   "account_ending": "3356",
+   "line_amounts": [
+    "500.25",
+    "149.48",
+    "126.34",
+    "85.23",
+    "-43.07"
+   ]
+  }
+ },
+ {
+  "file": "19.pdf",
+  "planted": null,
+  "expected": null,
+  "scan": false,
+  "fields": {
+   "supplier": "Bluestem Print Works",
+   "number": "BP-2705",
+   "date": "2026-11-06",
+   "due_date": "2026-12-06",
+   "currency": "USD",
+   "subtotal": "2236.56",
+   "tax": "145.38",
+   "total": "2381.94",
+   "account_ending": "2261",
+   "line_amounts": [
+    "33.51",
+    "389.20",
+    "1810.75",
+    "3.10"
+   ]
+  }
+ },
+ {
+  "file": "20.pdf",
+  "planted": null,
+  "expected": null,
+  "scan": false,
+  "fields": {
+   "supplier": "Calder Valley Coffee Roasters",
+   "number": "CV-2747",
+   "date": "2026-09-21",
+   "due_date": "2026-10-21",
+   "currency": "GBP",
+   "subtotal": "187.03",
+   "tax": "0.00",
+   "total": "187.03",
+   "account_ending": "9082",
+   "line_amounts": [
+    "9.56",
+    "68.99",
+    "118.32",
+    "-9.84"
+   ]
+  }
+ },
+ {
+  "file": "21.pdf",
+  "planted": "subtotal",
+  "expected": "subtotal",
+  "scan": false,
+  "fields": {
+   "supplier": "Calder Valley Coffee Roasters",
+   "number": "CV-2607",
+   "date": "2026-11-21",
+   "due_date": "2027-01-05",
+   "currency": "GBP",
+   "subtotal": "1253.39",
+   "tax": "0.00",
+   "total": "1253.39",
+   "account_ending": "9082",
+   "line_amounts": [
+    "34.28",
+    "46.47",
+    "272.64"
+   ]
+  }
+ },
+ {
+  "file": "22.pdf",
+  "planted": null,
+  "expected": null,
+  "scan": false,
+  "fields": {
+   "supplier": "Atelier Morvan SARL",
+   "number": "AM-2649",
+   "date": "2026-12-01",
+   "due_date": "2026-12-15",
+   "currency": "EUR",
+   "subtotal": "848.50",
+   "tax": "169.70",
+   "total": "1018.20",
+   "account_ending": "1848",
+   "line_amounts": [
+    "876.06",
+    "17.10",
+    "-44.66"
+   ]
+  }
+ },
+ {
+  "file": "23.pdf",
+  "planted": null,
+  "expected": null,
+  "scan": false,
+  "fields": {
+   "supplier": "Brightwater Office Cleaning Ltd",
+   "number": "BO-2684",
+   "date": "2026-09-17",
+   "due_date": "2026-10-17",
+   "currency": "GBP",
+   "subtotal": "418.05",
+   "tax": "83.61",
+   "total": "501.66",
+   "account_ending": "3356",
+   "line_amounts": [
+    "291.42",
+    "126.63"
+   ]
+  }
+ },
+ {
+  "file": "24.pdf",
+  "planted": null,
+  "expected": null,
+  "scan": false,
+  "fields": {
+   "supplier": "Kestrel Network Services",
+   "number": "KN-2733",
+   "date": "2026-09-16",
+   "due_date": "2026-10-31",
+   "currency": "GBP",
+   "subtotal": "3081.34",
+   "tax": "616.27",
+   "total": "3697.61",
+   "account_ending": "8237",
+   "line_amounts": [
+    "1686.06",
+    "1475.10",
+    "82.36",
+    "-162.18"
+   ]
+  }
+ },
+ {
+  "file": "25.pdf",
+  "planted": "tax",
+  "expected": "tax",
+  "scan": false,
+  "fields": {
+   "supplier": "Brightwater Office Cleaning Ltd",
+   "number": "BO-2754",
+   "date": "2026-09-09",
+   "due_date": "2026-10-09",
+   "currency": "GBP",
+   "subtotal": "1209.87",
+   "tax": "259.97",
+   "total": "1469.84",
+   "account_ending": "3356",
+   "line_amounts": [
+    "1092.70",
+    "100.44",
+    "16.73"
+   ]
+  }
+ },
+ {
+  "file": "26.pdf",
+  "planted": "supplier",
+  "expected": "supplier",
+  "scan": false,
+  "fields": {
+   "supplier": "Norwick Supplies",
+   "number": "H-2740",
+   "date": "2026-12-02",
+   "due_date": "2027-01-01",
+   "currency": "GBP",
+   "subtotal": "535.42",
+   "tax": "107.08",
+   "total": "642.50",
+   "account_ending": "4417",
+   "line_amounts": [
+    "131.34",
+    "201.00",
+    "116.28",
+    "86.80"
+   ]
+  }
+ },
+ {
+  "file": "27.pdf",
+  "planted": null,
+  "expected": null,
+  "scan": false,
+  "fields": {
+   "supplier": "Harrow & Finch Stationers",
+   "number": "H-2810",
+   "date": "2026-09-20",
+   "due_date": "2026-11-04",
+   "currency": "GBP",
+   "subtotal": "576.31",
+   "tax": "115.26",
+   "total": "691.57",
+   "account_ending": "4417",
+   "line_amounts": [
+    "84.06",
+    "492.25"
+   ]
+  }
+ },
+ {
+  "file": "28.pdf",
+  "planted": null,
+  "expected": null,
+  "scan": false,
+  "fields": {
+   "supplier": "Pinecrest Packaging Inc.",
+   "number": "PP-2621",
+   "date": "2026-11-26",
+   "due_date": "2026-12-26",
+   "currency": "USD",
+   "subtotal": "1758.54",
+   "tax": "145.08",
+   "total": "1903.62",
+   "account_ending": "7124",
+   "line_amounts": [
+    "28.86",
+    "273.48",
+    "126.50",
+    "1422.25",
+    "-92.55"
+   ]
+  }
+ },
+ {
+  "file": "29.pdf",
+  "planted": null,
+  "expected": null,
+  "scan": false,
+  "fields": {
+   "supplier": "Tallgrass Freight LLC",
+   "number": "TF-2838",
+   "date": "2026-10-08",
+   "due_date": "2026-11-07",
+   "currency": "USD",
+   "subtotal": "311.29",
+   "tax": "0.00",
+   "total": "311.29",
+   "account_ending": "5590",
+   "line_amounts": [
+    "107.36",
+    "116.72",
+    "87.21"
+   ]
+  }
+ },
+ {
+  "file": "30.pdf",
+  "planted": "duplicate_resent",
+  "expected": "duplicate",
+  "scan": true,
+  "fields": {
+   "supplier": "Pinecrest Packaging Inc.",
+   "number": "PP-2621",
+   "date": "2026-11-26",
+   "due_date": "2026-12-26",
+   "currency": "USD",
+   "subtotal": "1758.54",
+   "tax": "145.08",
+   "total": "1903.62",
+   "account_ending": "7124",
+   "line_amounts": [
+    "28.86",
+    "273.48",
+    "126.50",
+    "1422.25",
+    "-92.55"
+   ]
+  }
+ },
+ {
+  "file": "31.pdf",
+  "planted": null,
+  "expected": null,
+  "scan": false,
+  "fields": {
+   "supplier": "Van Loon Verlichting B.V.",
+   "number": "VL-2726",
+   "date": "2026-11-02",
+   "due_date": "2026-12-02",
+   "currency": "EUR",
+   "subtotal": "924.18",
+   "tax": "194.08",
+   "total": "1118.26",
+   "account_ending": "3905",
+   "line_amounts": [
+    "532.90",
+    "439.92",
+    "-48.64"
+   ]
+  }
+ },
+ {
+  "file": "32.pdf",
+  "planted": null,
+  "expected": null,
+  "scan": false,
+  "fields": {
+   "supplier": "Holzmann Werkzeuge GmbH",
+   "number": "HW-2712",
+   "date": "2026-11-24",
+   "due_date": "2027-01-08",
+   "currency": "EUR",
+   "subtotal": "1298.37",
+   "tax": "246.69",
+   "total": "1545.06",
+   "account_ending": "6673",
+   "line_amounts": [
+    "1014.06",
+    "275.16",
+    "9.15"
+   ]
+  }
+ },
+ {
+  "file": "33.pdf",
+  "planted": "tax",
+  "expected": "tax",
+  "scan": false,
+  "fields": {
+   "supplier": "Harrow & Finch Stationers",
+   "number": "H-2670",
+   "date": "2026-09-29",
+   "due_date": "2026-11-13",
+   "currency": "GBP",
+   "subtotal": "653.38",
+   "tax": "139.68",
+   "total": "793.06",
+   "account_ending": "4417",
+   "line_amounts": [
+    "170.88",
+    "482.50"
+   ]
+  }
+ },
+ {
+  "file": "34.pdf",
+  "planted": "line",
+  "expected": "line",
+  "scan": true,
+  "fields": {
+   "supplier": "Van Loon Verlichting B.V.",
+   "number": "VL-2656",
+   "date": "2026-10-18",
+   "due_date": "2026-11-01",
+   "currency": "EUR",
+   "subtotal": "402.29",
+   "tax": "84.48",
+   "total": "486.77",
+   "account_ending": "3905",
+   "line_amounts": [
+    "65.42",
+    "233.79",
+    "114.78",
+    "-11.70"
+   ]
+  }
+ },
+ {
+  "file": "35.pdf",
+  "planted": "kind",
+  "expected": "kind",
+  "scan": false,
+  "fields": {
+   "supplier": "Atelier Morvan SARL",
+   "number": "AM-2719",
+   "date": "2026-09-26",
+   "due_date": "2026-10-10",
+   "currency": "EUR",
+   "subtotal": "6523.77",
+   "tax": "1304.75",
+   "total": "7828.52",
+   "account_ending": "1848",
+   "line_amounts": [
+    "6345.84",
+    "64.44",
+    "46.04",
+    "46.64",
+    "20.81"
+   ]
+  }
+ },
+ {
+  "file": "36.pdf",
+  "planted": "account",
+  "expected": "account",
+  "scan": false,
+  "fields": {
+   "supplier": "Van Loon Verlichting B.V.",
+   "number": "VL-2796",
+   "date": "2026-09-27",
+   "due_date": "2026-10-27",
+   "currency": "EUR",
+   "subtotal": "1286.66",
+   "tax": "270.20",
+   "total": "1556.86",
+   "account_ending": "5929",
+   "line_amounts": [
+    "798.50",
+    "488.16"
+   ]
+  }
+ },
+ {
+  "file": "37.pdf",
+  "planted": null,
+  "expected": null,
+  "scan": false,
+  "fields": {
+   "supplier": "Atelier Morvan SARL",
+   "number": "AM-2789",
+   "date": "2026-09-28",
+   "due_date": "2026-10-28",
+   "currency": "EUR",
+   "subtotal": "2148.79",
+   "tax": "429.76",
+   "total": "2578.55",
+   "account_ending": "1848",
+   "line_amounts": [
+    "225.36",
+    "1691.61",
+    "110.12",
+    "121.70"
+   ]
+  }
+ },
+ {
+  "file": "38.pdf",
+  "planted": null,
+  "expected": null,
+  "scan": false,
+  "fields": {
+   "supplier": "Tallgrass Freight LLC",
+   "number": "TF-2628",
+   "date": "2026-11-04",
+   "due_date": "2026-12-04",
+   "currency": "USD",
+   "subtotal": "2779.85",
+   "tax": "0.00",
+   "total": "2779.85",
+   "account_ending": "5590",
+   "line_amounts": [
+    "1484.00",
+    "655.68",
+    "113.79",
+    "526.38"
+   ]
+  }
+ },
+ {
+  "file": "39.pdf",
+  "planted": "duplicate_resent",
+  "expected": "duplicate",
+  "scan": true,
+  "fields": {
+   "supplier": "Kestrel Network Services",
+   "number": "KN-2733",
+   "date": "2026-09-16",
+   "due_date": "2026-10-31",
+   "currency": "GBP",
+   "subtotal": "3081.34",
+   "tax": "616.27",
+   "total": "3697.61",
+   "account_ending": "8237",
+   "line_amounts": [
+    "1686.06",
+    "1475.10",
+    "82.36",
+    "-162.18"
+   ]
+  }
+ },
+ {
+  "file": "40.pdf",
+  "planted": "total",
+  "expected": "total",
+  "scan": false,
+  "fields": {
+   "supplier": "Calder Valley Coffee Roasters",
+   "number": "CV-2677",
+   "date": "2026-10-12",
+   "due_date": "2026-10-26",
+   "currency": "GBP",
+   "subtotal": "552.90",
+   "tax": "0.00",
+   "total": "570.90",
+   "account_ending": "9082",
+   "line_amounts": [
+    "73.40",
+    "479.50"
+   ]
+  }
+ }
+]
